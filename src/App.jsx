@@ -20,7 +20,7 @@ const DEFAULT_DM = {
   username: 'cristiano',
   verified: true,
   time: '3 мин.',
-  dmText: 'ndjd',
+  dmText: 'Бро, займи косарь',
   avatar: defaultAvatar,
   avatarUrl: '',
   online: true,
